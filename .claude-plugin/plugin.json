@@ -1,5 +1,5 @@
 {
-  "name": "bopomofo-crypto",
+  "name": "bopomofo-cipher",
   "version": "0.1.0",
   "description": "Bopomofo (Zhuyin) cipher - bidirectional conversion between US keyboard input and Chinese characters via Zhuyin phonetic mapping"
 }

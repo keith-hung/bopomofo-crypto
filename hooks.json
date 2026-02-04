@@ -1,0 +1,9 @@
+{
+  "hooks": [
+    {
+      "event": "UserPromptSubmit",
+      "command": "${CLAUDE_PLUGIN_ROOT}/hooks/scripts/detect-bopomofo.sh",
+      "timeout": 3000
+    }
+  ]
+}
